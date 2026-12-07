@@ -4,7 +4,7 @@
 <div class="wrap"><div class="doc"><h1>How it works</h1>
 <ol class="steps">
 <li><b>Connect an account.</b> A team member clicks “Connect Pinterest” and signs in to one of our own Pinterest accounts. Pinterest shows its consent screen listing the requested permissions; we press “Allow”. We repeat this for each of our accounts (one per store or content website).</li>
-<li><b>Authorize.</b> Pinterest sends us back to the tool's callback address on the team member's computer (<code>http://localhost:8765/callback</code>) with a one-time code, which the tool exchanges for an access token over HTTPS. The app secret and tokens never reach the browser.</li>
+<li><b>Authorize.</b> Pinterest sends us back to the tool's callback address on the team member's computer (<code>http://localhost:8911/callback</code>) with a one-time code, which the tool exchanges for an access token over HTTPS. The app secret and tokens never reach the browser.</li>
 <li><b>Choose boards.</b> The tool lists the boards on that account, and can create a new board for a product category or content topic.</li>
 <li><b>Prepare Pins.</b> For a store: a product image, title, description and the product-page link. For a content website: an article image, title, description and the article link.</li>
 <li><b>Schedule.</b> The tool creates each Pin at its scheduled time, spaced out through the day.</li>
